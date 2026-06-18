@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>ÆFLOW — Цифровая студия · Сайты, Telegram боты, ИИ агенты, автоматизация</title>
+  <meta name="description" content="ÆFLOW — цифровая студия. Премиальные сайты, Telegram боты, ИИ агенты и автоматизация бизнеса. Срок 1–3 недели. Код в вашей собственности." />
+  <meta name="theme-color" content="#F7F6F2" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ÆFLOW — Build the Future Flow" />
+  <meta property="og:description" content="Цифровые решения, движущиеся в ритме ваших амбиций. Сайты · Автоматизация · ИИ Агенты · Telegram Боты" />
+  <meta property="og:locale" content="ru_RU" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <!-- Film grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Custom cursor (desktop, fine pointer only — toggled by JS) -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"><span class="cursor__label"></span></div>
+  </div>
+
+  <!-- Floating glass navigation -->
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#hero" class="nav__brand" aria-label="ÆFLOW — на главную">ÆFLOW</a>
+      <ul class="nav__list">
+        <li><a href="#services" class="nav__link">Услуги</a></li>
+        <li><a href="#work" class="nav__link">Работы</a></li>
+        <li><a href="#process" class="nav__link">Процесс</a></li>
+        <li><a href="#contact" class="nav__link">Контакт</a></li>
+      </ul>
+      <a href="#contact" class="nav__cta magnetic" data-cursor="Open">Начать проект</a>
+      <button class="nav__burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile fullscreen glass menu -->
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <ul class="mobile-menu__list">
+      <li><a href="#services">Услуги</a></li>
+      <li><a href="#work">Работы</a></li>
+      <li><a href="#process">Процесс</a></li>
+      <li><a href="#contact">Контакт</a></li>
+    </ul>
+    <a href="#contact" class="mobile-menu__cta">Начать проект</a>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <canvas class="hero__canvas" aria-hidden="true"></canvas>
+
+      <!-- Mobile / no-WebGL fallback: static organic SVG blobs -->
+      <svg class="hero__svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <radialGradient id="blobA" cx="50%" cy="45%" r="60%">
+            <stop offset="0%" stop-color="#A8C49A" stop-opacity="0.9" />
+            <stop offset="100%" stop-color="#A8C49A" stop-opacity="0" />
+          </radialGradient>
+          <radialGradient id="blobB" cx="50%" cy="50%" r="55%">
+            <stop offset="0%" stop-color="#6BA3C5" stop-opacity="0.8" />
+            <stop offset="100%" stop-color="#6BA3C5" stop-opacity="0" />
+          </radialGradient>
+          <radialGradient id="blobC" cx="50%" cy="50%" r="55%">
+            <stop offset="0%" stop-color="#4A7C45" stop-opacity="0.55" />
+            <stop offset="100%" stop-color="#4A7C45" stop-opacity="0" />
+          </radialGradient>
+          <filter id="soft"><feGaussianBlur stdDeviation="40" /></filter>
+        </defs>
+        <g filter="url(#soft)">
+          <ellipse cx="430" cy="360" rx="320" ry="300" fill="url(#blobA)" />
+          <ellipse cx="980" cy="430" rx="360" ry="320" fill="url(#blobB)" />
+          <ellipse cx="720" cy="640" rx="300" ry="260" fill="url(#blobC)" />
+        </g>
+      </svg>
+
+      <div class="hero__inner">
+        <p class="hero__label reveal">ÆFLOW — DIGITAL STUDIO</p>
+        <h1 class="hero__title" data-split-lines>
+          <span class="line">Build the</span>
+          <span class="line">Future Flow</span>
+        </h1>
+        <p class="hero__sub reveal">Цифровые решения, движущиеся в ритме ваших амбиций.<br />Сайты · Автоматизация · ИИ Агенты · Telegram Боты</p>
+        <div class="hero__actions reveal">
+          <a href="#contact" class="btn btn--glass magnetic" data-cursor="Open">Начать проект</a>
+          <a href="#services" class="btn btn--ghost" data-cursor="View">Смотреть услуги</a>
+        </div>
+      </div>
+
+      <a href="#services" class="scroll-ind" aria-label="Прокрутить вниз">
+        <span class="scroll-ind__line"><span class="scroll-ind__dot"></span></span>
+        <span class="scroll-ind__txt">SCROLL</span>
+      </a>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <header class="section__head">
+        <p class="section__label reveal">01 — Услуги</p>
+        <h2 class="section__title reveal" data-split-words>Что мы создаём</h2>
+      </header>
+
+      <div class="cards">
+        <article class="card tilt reveal" data-cursor="View">
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18"/><path d="M7 6.5h.01M10 6.5h.01"/></svg>
+          </div>
+          <h3 class="card__title">Разработка сайтов</h3>
+          <p class="card__desc">Премиальные сайты, которые не просто выглядят красиво — они конвертируют.</p>
+          <ul class="card__tags">
+            <li>Лендинги</li><li>Веб-приложения</li><li>E-commerce</li><li>Дашборды</li>
+          </ul>
+          <span class="card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </span>
+        </article>
+
+        <article class="card tilt reveal" data-cursor="View">
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m22 3-9.5 9.5"/><path d="M22 3 15 21l-3.5-7.5L4 10z"/></svg>
+          </div>
+          <h3 class="card__title">Telegram Боты и Мини-приложения</h3>
+          <p class="card__desc">Мощные боты, которые работают пока вы спите.</p>
+          <ul class="card__tags">
+            <li>Лид-боты</li><li>Мини-приложения</li><li>Оплаты</li><li>CRM-боты</li>
+          </ul>
+          <span class="card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </span>
+        </article>
+
+        <article class="card tilt reveal" data-cursor="View">
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M8 2h8"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg>
+          </div>
+          <h3 class="card__title">ИИ Агенты</h3>
+          <p class="card__desc">Интеллектуальные агенты, которые думают и действуют.</p>
+          <ul class="card__tags">
+            <li>Контент-агенты</li><li>Продажи</li><li>Исследования</li><li>Мульти-агент</li>
+          </ul>
+          <span class="card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </span>
+        </article>
+
+        <article class="card tilt reveal" data-cursor="View">
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-9M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></svg>
+          </div>
+          <h3 class="card__title">Автоматизация бизнеса</h3>
+          <p class="card__desc">Картируем ваши процессы и устраняем всё, что не требует участия человека.</p>
+          <ul class="card__tags">
+            <li>Интеграции</li><li>Воркфлоу</li><li>Отчётность</li><li>CRM</li>
+          </ul>
+          <span class="card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </span>
+        </article>
+      </div>
+
+      <div class="section__cta reveal">
+        <a href="#contact" class="btn btn--solid magnetic" data-cursor="Open">Начать проект</a>
+      </div>
+    </section>
+
+    <!-- ============ WHY / STATS ============ -->
+    <section class="section why" id="why">
+      <header class="section__head">
+        <p class="section__label reveal">02 — Почему ÆFLOW</p>
+        <h2 class="section__title reveal" data-split-words>Цифры, которые снимают вопросы</h2>
+      </header>
+
+      <div class="stats">
+        <div class="stat reveal">
+          <span class="stat__num" data-count="1-3" data-suffix="">1–3</span>
+          <span class="stat__unit">недели</span>
+          <p class="stat__desc">От идеи до запуска. Никакого затягивания на месяцы.</p>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num" data-count="100" data-suffix="%">0%</span>
+          <span class="stat__unit">ваш код</span>
+          <p class="stat__desc">Исходный код в вашей собственности. Полная свобода после запуска.</p>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num" data-count="24/7" data-suffix="">24/7</span>
+          <span class="stat__unit">работа ИИ</span>
+          <p class="stat__desc">Агенты работают круглосуточно, без выходных и усталости.</p>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num stat__num--inf">∞</span>
+          <span class="stat__unit">масштаб</span>
+          <p class="stat__desc">Архитектура, которая растёт вместе с вашим бизнесом.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRINCIPLES ============ -->
+    <section class="section principles" id="principles">
+      <header class="section__head">
+        <p class="section__label reveal">03 — Принципы</p>
+        <h2 class="section__title reveal" data-split-words>Как мы работаем</h2>
+      </header>
+
+      <div class="principle reveal">
+        <div class="principle__index"><span>01</span></div>
+        <div class="principle__body">
+          <h3>ИИ в основе, не надстройке</h3>
+          <p>Искусственный интеллект встроен в фундамент решения с первого дня — он не приклеен сверху ради галочки. Поэтому продукт думает, а не просто отвечает.</p>
+        </div>
+      </div>
+
+      <div class="principle reveal">
+        <div class="principle__index"><span>02</span></div>
+        <div class="principle__body">
+          <h3>Владение, не зависимость</h3>
+          <p>Вы получаете полный исходный код и доступы. Никаких закрытых платформ и вечных подписок — продукт принадлежит вам, а не нам.</p>
+        </div>
+      </div>
+
+      <div class="principle reveal">
+        <div class="principle__index"><span>03</span></div>
+        <div class="principle__body">
+          <h3>Скорость без компромиссов</h3>
+          <p>1–3 недели до рабочего результата. Быстро — не значит на шаблоне: каждый проект собирается под вашу задачу, без потери качества.</p>
+        </div>
+      </div>
+
+      <div class="principle reveal">
+        <div class="principle__index"><span>04</span></div>
+        <div class="principle__body">
+          <h3>Фокус на результате</h3>
+          <p>Меряем успех не строчками кода, а вашими метриками: заявки, продажи, сэкономленные часы. Передаём с документацией и обучением — вы не останетесь один на один с продуктом.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK / CASES ============ -->
+    <section class="section work" id="work">
+      <header class="section__head">
+        <p class="section__label reveal">04 — Работы</p>
+        <h2 class="section__title reveal" data-split-words>Кейсы</h2>
+        <p class="section__lead reveal">Первые проекты в работе — кейсы документируются. Скоро здесь появятся результаты.</p>
+      </header>
+
+      <div class="cases">
+        <article class="case reveal"><div class="case__shimmer"></div><span class="case__soon">Скоро</span></article>
+        <article class="case reveal"><div class="case__shimmer"></div><span class="case__soon">Скоро</span></article>
+        <article class="case reveal"><div class="case__shimmer"></div><span class="case__soon">Скоро</span></article>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section process" id="process">
+      <header class="section__head">
+        <p class="section__label reveal">05 — Процесс</p>
+        <h2 class="section__title reveal" data-split-words>Путь проекта</h2>
+      </header>
+
+      <div class="timeline">
+        <div class="step reveal">
+          <span class="step__dot" aria-hidden="true"></span>
+          <span class="step__no">01</span>
+          <h3 class="step__title">Знакомство</h3>
+          <p class="step__desc">Разбираемся в задаче, целях и контексте. Фиксируем, что считаем успехом.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step__dot" aria-hidden="true"></span>
+          <span class="step__no">02</span>
+          <h3 class="step__title">Архитектура</h3>
+          <p class="step__desc">Проектируем решение и стек. Согласуем объём и сроки до старта.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step__dot" aria-hidden="true"></span>
+          <span class="step__no">03</span>
+          <h3 class="step__title">Разработка</h3>
+          <p class="step__desc">Собираем продукт итерациями. Вы видите прогресс, а не «чёрный ящик».</p>
+        </div>
+        <div class="step reveal">
+          <span class="step__dot" aria-hidden="true"></span>
+          <span class="step__no">04</span>
+          <h3 class="step__title">Запуск и передача</h3>
+          <p class="step__desc">Запускаем, отдаём код и доступы, обучаем команду. Поддержка после старта.</p>
+        </div>
+        <span class="timeline__track" aria-hidden="true"><span class="timeline__fill"></span></span>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="contact__head">
+        <p class="section__label reveal">06 — Контакт</p>
+        <h2 class="contact__title reveal" data-split-words>Давайте создадим что-то особенное</h2>
+        <p class="contact__lead reveal">Расскажите о задаче — отвечу лично. Быстрее всего в Telegram.</p>
+        <a href="https://t.me/tdv_al" class="contact__tg magnetic" target="_blank" rel="noopener" data-cursor="Open">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 3-9.5 9.5"/><path d="M22 3 15 21l-3.5-7.5L4 10z"/></svg>
+          <span>@tdv_al</span>
+        </a>
+      </div>
+
+      <form class="form reveal" novalidate>
+        <div class="field">
+          <input class="field__input" type="text" id="f-name" name="name" required placeholder=" " autocomplete="name" />
+          <label class="field__label" for="f-name">Ваше имя</label>
+          <span class="field__line" aria-hidden="true"></span>
+        </div>
+        <div class="field">
+          <input class="field__input" type="text" id="f-contact" name="contact" required placeholder=" " autocomplete="email" />
+          <label class="field__label" for="f-contact">Telegram или Email</label>
+          <span class="field__line" aria-hidden="true"></span>
+        </div>
+        <div class="field">
+          <textarea class="field__input field__input--area" id="f-msg" name="message" rows="3" required placeholder=" "></textarea>
+          <label class="field__label" for="f-msg">Сообщение</label>
+          <span class="field__line" aria-hidden="true"></span>
+        </div>
+        <button type="submit" class="btn btn--solid form__submit magnetic" data-cursor="Click">Отправить →</button>
+        <p class="form__status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__brand">ÆFLOW</span>
+      <p class="footer__tag">Build the Future Flow</p>
+      <ul class="footer__links">
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#process">Процесс</a></li>
+        <li><a href="https://t.me/tdv_al" target="_blank" rel="noopener">Telegram</a></li>
+      </ul>
+      <span class="footer__year"></span>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
